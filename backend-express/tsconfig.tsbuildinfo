@@ -1,0 +1,1 @@
+{"root":["./src/app.ts","./src/server.ts","./src/config/openaiconfig.ts","./src/controllers/generatecontroller.ts","./src/models/coverletterrequest.ts","./src/models/coverletterresponse.ts","./src/routes/generate.ts","./src/services/coverletterservice.ts","./src/services/openaiservice.ts","./src/utils/pdfgenerator.ts"],"version":"5.9.3"}

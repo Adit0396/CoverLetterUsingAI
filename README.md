@@ -1,55 +1,89 @@
-# Cover Letter Generator
+Cover Letter Generator Using AI
 
-A React application that generates personalized cover letters by leveraging GPT-based
-models. Upload your resume in PDF format, provide a job description, select a model, and
-generate a cover letter that can be viewed as text or downloaded as a PDF.
+A React + TypeScript application that generates personalized cover letters using GPT-based models. Upload your résumé, provide a job description, select a model, and generate a professional cover letter that can be viewed as text or downloaded as a PDF.
 
-## Features
+Features
 
-- **Dynamic Cover Letter Generation:** Create a tailored cover letter based on your resume
-  and job description.
-- **Multiple Model Support:** Choose between GPT-4, GPT-4 Mini, and GPT-3.5 Turbo.
-- **PDF Download:** Download the generated cover letter as a timestamped PDF file.
-- **Text Preview:** View the cover letter text directly in your browser.
-- **Error Handling:** User-friendly error messages for missing inputs or generation
-  issues.
+Dynamic Cover Letter Generation – Generate tailored cover letters based on your résumé and job description.
 
-## Installation
+Multiple Model Support – Choose between GPT-4, GPT-5 Mini, and GPT-3.5 Turbo.
 
-### Prerequisites
+PDF Download – Download generated cover letters as timestamped PDF files.
 
-- Node.js (v14 or later)
-- npm (v6 or later) or yarn
+Text Preview – Preview the generated cover letter directly in your browser.
 
-### Steps
+Error Handling – Friendly error messages for missing inputs or generation issues.
 
-**Clone the Repository:**
-```bash
-git clone git@github.com:krvvko/cover-letter-ai-generator.git
-cd cover-letter-ai-generator
-```
+## Screenshot
 
-**Create .env from .env-example:**
-```dotenv
-OPENAI_API_KEY=""
+Here’s a preview of the generated cover letter:
 
+![Cover Letter Preview](./SamplePDF.jpeg)
+
+
+Installation
+Prerequisites
+
+Node.js (v14 or later)
+
+npm (v6 or later) or yarn
+
+Steps
+
+Clone the Repository:
+
+git clone https://github.com/Adit0396/CoverLetterUsingAI.git
+cd CoverLetterUsingAI
+
+
+Create .env file (based on .env-example):
+
+OPENAI_API_KEY="your_openai_api_key_here"
 PORT=3000
-```
 
-**Install dependencies:**
-```bash
+
+Install Backend Dependencies and Start:
+
 cd backend-express
-npm i
+npm install
 npm run build
 npm start
-cd ../frontend-react
-npm i
-npm start dev
-```
 
-**Open in browser:**
+
+Install Frontend Dependencies and Start:
+
+cd ../frontend-react
+npm install
+npm run dev
+
+
+Open in Browser:
+
 http://localhost:5173
 
-**License:**
+Usage
 
-This project is licensed under the MIT License.
+Upload your résumé in PDF format.
+
+Paste or type the job description.
+
+Select the GPT model to use.
+
+Click Generate Cover Letter.
+
+View the generated letter in the browser or download as PDF.
+
+License
+
+This project is licensed under the MIT License – see the LICENSE
+ file for details.
+
+You are free to use, modify, and distribute this project in accordance with the MIT license.
+
+Optional Notes / Best Practices
+
+Make sure your OpenAI API key is kept secret and not committed to GitHub.
+
+Use the GPT-5 Mini model to save tokens and reduce costs.
+
+Limit prompt length and max tokens to keep API usage cheap.
