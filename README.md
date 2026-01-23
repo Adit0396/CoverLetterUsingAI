@@ -73,6 +73,14 @@ Click Generate Cover Letter.
 
 View the generated letter in the browser or download as PDF.
 
+
+Credit & Live Demo
+
+This project is based on the work of krvvko
+. Full credit goes to them for the original implementation of the Cover Letter Generator using React + TypeScript.
+
+You can test the live version here: https://coverletterusingai-frontend.onrender.com/
+
 License
 
 This project is licensed under the MIT License – see the LICENSE
